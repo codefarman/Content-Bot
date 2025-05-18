@@ -1,0 +1,35 @@
+/* .outer-card {
+    transition: box-shadow 0.3s ease;
+}
+.outer-card:hover {
+    box-shadow:
+    0 0 8px 2px white,
+    0 0 15px 4px white;
+}
+
+.inner-card {
+    transition: box-shadow 0.3 ease, border-colors 0.3s ease;
+    border-color: white;
+}
+
+.inner-card:hover {
+    box-shadow:
+      0 0 6px 1px white,
+      0 0 10px 2px white;
+    border-color: white;
+    cursor: pointer;
+  }
+
+  .btn-glow {
+    transition: box-shadow 0.3s ease;
+  }
+  .btn-glow:hover {
+    box-shadow:
+      0 0 6px 1px white,
+      0 0 10px 2px white;
+    cursor: pointer;
+  }
+ */
+
+
+ 
