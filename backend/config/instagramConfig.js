@@ -1,0 +1,2 @@
+export const INSTAGRAM_ACCOUNT_ID = process.env.INSTAGRAM_ACCOUNT_ID;
+export const ACCESS_TOKEN = process.env.INSTAGRAM_ACCESS_TOKEN;
